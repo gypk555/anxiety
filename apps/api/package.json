@@ -25,16 +25,16 @@
     "@anxiocare/shared": "*",
     "@fastify/cookie": "^11.1.5",
     "@fastify/helmet": "^13.2.0",
-    "@fastify/rate-limit": "^11.2.2",
-    "@fastify/static": "^10.1.10",
+    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/static": "^10.1.12",
     "fastify": "^5.12.8",
-    "nodemailer": "^10.3.1",
+    "nodemailer": "^10.6.1",
     "pino": "^10.4.0",
-    "postgres": "^4.1.0",
+    "postgres": "^4.1.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.10",
     "@types/nodemailer": "^8.0.2",
     "embedded-postgres": "^18.6.0-beta.19",
     "esbuild": "^0.28.2"
